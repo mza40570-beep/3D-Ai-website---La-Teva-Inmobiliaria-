@@ -1,0 +1,2390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LA TEVA IMMOBILIÀRIA — Barcelona</title>
+<meta name="description" content="La Teva Immobiliària · Les Corts, Barcelona. Firma inmobiliaria de rigor arquitectónico y notarial. Compra, venta y alquiler con valoración en 24–48 h.">
+<meta name="theme-color" content="#F7F5F0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.higgs.ai" crossorigin>
+<link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin>
+<link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/seraphine" rel="stylesheet">
+<style>
+:root{
+  --serif:"Seraphine",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",-apple-system,BlinkMacSystemFont,sans-serif;
+  --bg:#F7F5F0;
+  --surface-alt:#ECE8DF;
+  --surface-card:rgba(247,245,240,0.96);
+  --ink:#162438;
+  --slate:#2E3744;
+  --accent:#2C4A6E;
+  --border:#D6D0C4;
+  --scene-dark:#14181F;
+  --vh:1vh;
+  --travel:calc(var(--vh) * 340);
+}
+@supports (height:1svh){
+  :root{--vh:1svh}
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{
+  -webkit-text-size-adjust:100%;
+  background:var(--bg);
+  color:var(--ink);
+  scroll-behavior:smooth;
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:17px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4,p,figure,ul,ol{margin:0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer}
+img,video,canvas,svg{display:block}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+::selection{background:var(--ink);color:var(--bg)}
+
+.tnum{font-variant-numeric:tabular-nums}
+
+/* ============================================================
+   HEADER NAVIGATION — ESCRITURA NOTARIAL (SINGLE BASELINE)
+   ============================================================ */
+header.nav{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:20;
+  background:var(--surface-card);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  box-shadow:none;
+  opacity:0;
+  transform:translate3d(0,-6px,0);
+  transition:background 0.2s ease,border-color 0.2s ease;
+}
+.nav__inner{
+  max-width:1440px;
+  margin-inline:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  padding:8px clamp(20px,3.5vw,48px);
+  min-height:52px;
+}
+.nav__brand{
+  display:inline-flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  gap:3px;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.nav__brand-main{
+  font-family:var(--sans);
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:0.08em;
+  line-height:1;
+  color:var(--ink);
+  text-transform:uppercase;
+}
+.nav__brand-sub{
+  font-family:var(--sans);
+  font-size:9.5px;
+  font-weight:500;
+  letter-spacing:0.26em;
+  line-height:1;
+  color:var(--slate);
+  text-transform:uppercase;
+}
+.nav__cluster{
+  display:flex;
+  align-items:center;
+  gap:clamp(20px,2.8vw,40px);
+}
+.nav__links{
+  display:flex;
+  align-items:baseline;
+  gap:clamp(18px,2.4vw,34px);
+}
+.nav__link{
+  position:relative;
+  padding:4px 0 8px;
+  font-size:14px;
+  font-weight:500;
+  letter-spacing:0.01em;
+  color:var(--slate);
+  white-space:nowrap;
+  flex-shrink:0;
+  transition:color 0.18s ease;
+}
+.nav__link:hover{color:var(--ink)}
+.nav__link::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:2px;
+  background:var(--accent);
+  transform:scaleX(0);
+  transform-origin:0 50%;
+  transition:transform 0.22s cubic-bezier(0.16,1,0.3,1);
+}
+.nav__link.is-active{
+  color:var(--ink);
+}
+.nav__link.is-active::after{
+  transform:scaleX(1);
+}
+.lang-toggle{
+  display:inline-flex;
+  align-items:baseline;
+  gap:6px;
+  padding:4px 0 8px;
+  border-bottom:1px solid transparent;
+  background:transparent;
+  color:var(--slate);
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  transition:color 0.18s ease,border-color 0.18s ease;
+}
+.lang-toggle:hover{
+  color:var(--ink);
+  border-bottom-color:var(--border);
+}
+.lang-toggle span.is-on{
+  color:var(--ink);
+  font-weight:600;
+}
+.nav__cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:34px;
+  padding:0 15px;
+  background:var(--ink);
+  color:var(--bg);
+  border:1.5px solid var(--ink);
+  border-radius:3px;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.02em;
+  white-space:nowrap;
+  box-shadow:none;
+  align-self:center;
+  transition:background 0.18s ease,border-color 0.18s ease;
+}
+.nav__cta:hover{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--bg);
+}
+.nav__burger{
+  display:none;
+  width:36px;
+  height:36px;
+  align-items:center;
+  justify-content:center;
+  border:1.5px solid var(--ink);
+  border-radius:3px;
+  color:var(--ink);
+  align-self:center;
+}
+
+.mobile-drawer{
+  position:fixed;
+  inset:52px 0 0 0;
+  z-index:19;
+  background:var(--bg);
+  border-top:1px solid var(--border);
+  padding:28px clamp(20px,5vw,36px);
+  display:none;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.mobile-drawer.is-open{display:flex}
+.mobile-drawer__links{
+  display:flex;
+  flex-direction:column;
+}
+.mobile-drawer__links a{
+  padding:16px 0;
+  border-bottom:1px solid var(--border);
+  font-family:var(--serif);
+  font-size:24px;
+  font-weight:400;
+  letter-spacing:-0.01em;
+  color:var(--ink);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.mobile-drawer__links a.is-active{color:var(--accent)}
+.mobile-drawer__meta{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding-top:20px;
+  border-top:1px solid var(--border);
+  font-size:14px;
+  color:var(--slate);
+}
+
+/* ============================================================
+   PART 1 & 2: SCROLL-DRIVEN IMMERSIVE HERO STAGE
+   ============================================================ */
+main#story{
+  position:relative;
+  height:calc(100vh + var(--travel));
+  height:calc(100svh + var(--travel));
+  background:var(--scene-dark);
+}
+.stage{
+  position:sticky;
+  top:0;
+  width:100%;
+  height:100vh;
+  height:100svh;
+  overflow:hidden;
+  background:var(--scene-dark);
+}
+
+/* Layer 1: #view (.sky) */
+#view{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  will-change:transform,opacity;
+}
+#skyFrame{
+  position:absolute;
+  left:0;
+  top:0;
+  width:2048px;
+  height:1360px;
+  transform-origin:0 0;
+  will-change:transform;
+}
+img#heroImg{
+  position:absolute;
+  left:0;
+  top:0;
+  width:2048px;
+  height:1360px;
+  max-width:none;
+  object-fit:cover;
+  pointer-events:none;
+}
+video#heroVid{
+  position:absolute;
+  left:0;
+  top:208px;
+  width:2048px;
+  height:1152px;
+  max-width:none;
+  object-fit:fill;
+  pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 61%,#000 65.2%);
+  mask-image:linear-gradient(to bottom,transparent 61%,#000 65.2%);
+}
+
+/* Layer 2: #head (BARCELONA) */
+#head{
+  position:absolute;
+  inset:0;
+  z-index:2;
+  pointer-events:none;
+  display:block;
+}
+span#word{
+  position:absolute;
+  left:50%;
+  top:0;
+  font-family:var(--serif);
+  font-weight:400;
+  color:var(--bg);
+  letter-spacing:-0.015em;
+  line-height:1.06;
+  white-space:nowrap;
+  user-select:none;
+  will-change:transform,opacity;
+}
+
+/* Layer 3: #tower */
+#tower{
+  position:absolute;
+  inset:0;
+  z-index:3;
+  pointer-events:none;
+  will-change:transform,opacity;
+}
+#towerFrame{
+  position:absolute;
+  left:0;
+  top:0;
+  width:2048px;
+  height:1360px;
+  transform-origin:0 0;
+  will-change:transform;
+}
+#towerSvg{
+  width:2048px;
+  height:1360px;
+  display:block;
+}
+
+/* Layer 4: span#script */
+span#script{
+  position:absolute;
+  left:50%;
+  top:0;
+  z-index:4;
+  font-family:var(--sans);
+  font-weight:500;
+  font-size:13px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--bg);
+  white-space:nowrap;
+  max-width:calc(100vw - 32px);
+  overflow:hidden;
+  text-overflow:ellipsis;
+  pointer-events:none;
+  user-select:none;
+  will-change:transform,opacity;
+}
+
+/* Layer 5: .shade */
+.shade{
+  position:absolute;
+  inset:0;
+  z-index:5;
+  pointer-events:none;
+  background:linear-gradient(to top,rgba(22,36,56,0.72) 0%,rgba(22,36,56,0.22) 38%,rgba(22,36,56,0) 64%);
+  will-change:opacity;
+}
+
+/* Layer 6: #room */
+#room{
+  position:absolute;
+  inset:0;
+  z-index:6;
+  pointer-events:none;
+  will-change:opacity;
+}
+#roomBox{
+  position:absolute;
+  left:0;
+  top:0;
+  width:2048px;
+  height:1360px;
+  transform-origin:0 0;
+  will-change:transform;
+}
+canvas#roomCv{
+  position:absolute;
+  left:0;
+  top:0;
+  width:2048px;
+  height:1360px;
+  display:block;
+}
+.room-ext{
+  position:absolute;
+  background:var(--scene-dark);
+  pointer-events:none;
+}
+.room-ext--l{right:2047px;top:-4000px;width:6000px;height:9360px}
+.room-ext--r{left:2047px;top:-4000px;width:6000px;height:9360px}
+.room-ext--t{left:0;bottom:1359px;width:2048px;height:4000px}
+.room-ext--b{left:0;top:1359px;width:2048px;height:4000px}
+
+.scroll-cue{
+  position:absolute;
+  left:50%;
+  bottom:24px;
+  transform:translateX(-50%);
+  z-index:8;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:7px 14px;
+  background:var(--surface-card);
+  border:1px solid var(--border);
+  border-radius:2px;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--ink);
+  pointer-events:none;
+  will-change:opacity,transform;
+}
+.scroll-cue__line{
+  width:24px;
+  height:1.5px;
+  background:var(--border);
+  position:relative;
+  overflow:hidden;
+}
+.scroll-cue__line::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--accent);
+  transform:translateX(-100%);
+  animation:cueSlide 2.2s cubic-bezier(0.16,1,0.3,1) infinite;
+}
+@keyframes cueSlide{
+  0%{transform:translateX(-100%)}
+  50%{transform:translateX(0)}
+  100%{transform:translateX(100%)}
+}
+
+/* Layer 9: Four article.card elements — AAA Limestone Editorial Cards */
+article.card{
+  position:absolute;
+  z-index:9;
+  background:var(--surface-card);
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  border:1px solid var(--border);
+  border-radius:3px;
+  box-shadow:none;
+  display:flex;
+  flex-direction:column;
+  will-change:transform,opacity;
+  pointer-events:none;
+}
+article.card.is-live{pointer-events:auto}
+.card__media{
+  position:relative;
+  width:100%;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:2px;
+  background:var(--surface-alt);
+  border:1px solid var(--border);
+}
+.card__media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.card__head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:10px;
+  padding-top:8px;
+  padding-bottom:7px;
+  border-bottom:1px solid var(--border);
+}
+.card__head > div{min-width:0}
+.card__title{
+  font-family:var(--serif);
+  font-size:19px;
+  font-weight:400;
+  letter-spacing:-0.01em;
+  line-height:1.16;
+  color:var(--ink);
+}
+.card__sub{
+  margin-top:2px;
+  font-size:13.5px;
+  font-weight:400;
+  line-height:1.3;
+  color:var(--slate);
+}
+.card__price{
+  font-size:18px;
+  font-weight:600;
+  letter-spacing:-0.015em;
+  line-height:1.15;
+  color:var(--accent);
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.card__specs{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 0 8px;
+  font-size:13.5px;
+  font-weight:400;
+  color:var(--slate);
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.card__specs svg{
+  width:15px;
+  height:15px;
+  flex-shrink:0;
+  color:var(--accent);
+}
+.card__actions{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.card__btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  min-height:33px;
+  padding:0 10px;
+  border-radius:2px;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.02em;
+  white-space:nowrap;
+  box-shadow:none;
+  transition:background 0.18s ease,border-color 0.18s ease,color 0.18s ease;
+}
+.card__btn--primary{
+  background:var(--ink);
+  border:1.5px solid var(--ink);
+  color:var(--bg);
+}
+.card__btn--primary:hover{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--bg);
+}
+.card__btn--secondary{
+  background:transparent;
+  border:1.5px solid var(--ink);
+  color:var(--ink);
+}
+.card__btn--secondary:hover{
+  background:var(--surface-alt);
+}
+.card__btn svg{
+  width:14px;
+  height:14px;
+  flex-shrink:0;
+}
+
+/* ============================================================
+   SECTIONS — "ESCRITURA NOTARIAL" ARCHITECTURAL SYSTEM
+   ============================================================ */
+.sections-wrap{
+  position:relative;
+  z-index:10;
+  background:var(--bg);
+  color:var(--ink);
+  border-top:1px solid var(--border);
+}
+.section{
+  max-width:1440px;
+  margin-inline:auto;
+  padding:clamp(72px,10vh,116px) clamp(20px,3.5vw,48px);
+  border-bottom:1px solid var(--border);
+  scroll-margin-top:52px;
+}
+.sec-kicker{
+  display:block;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+.sec-h1{
+  margin-top:16px;
+  font-family:var(--serif);
+  font-size:clamp(3rem,4.9vw,4.6rem);
+  font-weight:400;
+  letter-spacing:-0.015em;
+  line-height:1.06;
+  color:var(--ink);
+  text-wrap:balance;
+}
+.sec-h2{
+  margin-top:14px;
+  font-family:var(--serif);
+  font-size:clamp(2.4rem,3.8vw,3.6rem);
+  font-weight:400;
+  letter-spacing:-0.015em;
+  line-height:1.08;
+  color:var(--ink);
+  text-wrap:balance;
+}
+.sec-sub{
+  font-family:var(--serif);
+  font-size:clamp(1.5rem,2vw,1.85rem);
+  font-weight:400;
+  line-height:1.2;
+  letter-spacing:-0.01em;
+  color:var(--ink);
+}
+.sec-lead{
+  margin-top:20px;
+  font-size:clamp(1.0625rem,1.2vw,1.1875rem);
+  font-weight:400;
+  line-height:1.55;
+  color:var(--slate);
+  max-width:54ch;
+}
+
+/* Asymmetric 1.3fr / 0.7fr Header Composition */
+.asym-head{
+  display:grid;
+  grid-template-columns:1.3fr 0.7fr;
+  gap:clamp(32px,5vw,72px);
+  align-items:end;
+}
+.dossier-box{
+  background:var(--surface-alt);
+  border-top:1px solid var(--ink);
+  border-bottom:1px solid var(--border);
+  padding:22px 24px;
+  border-radius:2px;
+}
+.dossier-box__title{
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--ink);
+  padding-bottom:14px;
+  border-bottom:1px solid var(--border);
+}
+.dossier-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:16px;
+  padding:13px 0;
+  border-bottom:1px solid var(--border);
+}
+.dossier-row:last-child{
+  border-bottom:0;
+  padding-bottom:0;
+}
+.dossier-row__k{
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.04em;
+  color:var(--slate);
+}
+.dossier-row__v{
+  font-size:20px;
+  font-weight:600;
+  color:var(--accent);
+  text-align:right;
+  white-space:nowrap;
+}
+.dossier-row__v--ink{
+  font-size:17px;
+  font-weight:500;
+  color:var(--ink);
+}
+
+/* Buttons */
+.btn-row{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+.btn-arch{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:44px;
+  padding:0 22px;
+  border-radius:3px;
+  font-size:14px;
+  font-weight:500;
+  letter-spacing:0.01em;
+  white-space:nowrap;
+  box-shadow:none;
+  transition:background 0.18s ease,color 0.18s ease,border-color 0.18s ease;
+}
+.btn-arch--primary{
+  background:var(--ink);
+  color:var(--bg);
+  border:1.5px solid var(--ink);
+}
+.btn-arch--primary:hover{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:var(--bg);
+}
+.btn-arch--secondary{
+  background:transparent;
+  color:var(--ink);
+  border:1.5px solid var(--ink);
+}
+.btn-arch--secondary:hover{
+  background:var(--surface-alt);
+}
+
+/* Horizontal 3-Column Process Grid (NO circles, NO boxes around numbers) */
+.process-grid{
+  margin-top:52px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.process-col{
+  padding:28px 28px 30px 0;
+  border-right:1px solid var(--border);
+}
+.process-col:nth-child(2){
+  padding-left:28px;
+}
+.process-col:last-child{
+  padding-left:28px;
+  padding-right:0;
+  border-right:0;
+}
+.process-col__num{
+  display:block;
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:0.14em;
+  color:var(--accent);
+  margin-bottom:12px;
+}
+.process-col h3{
+  font-family:var(--serif);
+  font-size:clamp(1.5rem,2vw,1.85rem);
+  font-weight:400;
+  line-height:1.2;
+  letter-spacing:-0.01em;
+  color:var(--ink);
+}
+.process-col p{
+  margin-top:10px;
+  font-size:clamp(1.0625rem,1.2vw,1.1875rem);
+  font-weight:400;
+  line-height:1.55;
+  color:var(--slate);
+  max-width:40ch;
+}
+
+.vender-media{
+  margin-top:44px;
+  display:grid;
+  grid-template-columns:1.3fr 0.7fr;
+  gap:clamp(24px,4vw,56px);
+  align-items:stretch;
+}
+.arch-frame{
+  border:1px solid var(--border);
+  border-radius:3px;
+  overflow:hidden;
+  background:var(--surface-alt);
+}
+.arch-frame img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  aspect-ratio:16/9;
+}
+.vender-note{
+  background:var(--surface-alt);
+  border:1px solid var(--border);
+  border-radius:3px;
+  padding:clamp(24px,3vw,34px);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:24px;
+}
+.vender-note p{
+  font-size:clamp(1.0625rem,1.2vw,1.1875rem);
+  line-height:1.55;
+  color:var(--slate);
+}
+.vender-stat{
+  padding-top:18px;
+  border-top:1px solid var(--border);
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:16px;
+}
+.vender-stat__k{
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--slate);
+}
+.vender-stat__v{
+  font-size:24px;
+  font-weight:600;
+  color:var(--accent);
+}
+
+/* Alquilar Section */
+.alquilar-layout{
+  margin-top:44px;
+  display:grid;
+  grid-template-columns:1.2fr 0.8fr;
+  gap:clamp(28px,4.5vw,64px);
+  align-items:stretch;
+}
+.rental-table{
+  border-top:1px solid var(--ink);
+  border-bottom:1px solid var(--border);
+}
+.rental-row{
+  display:grid;
+  grid-template-columns:1.4fr 0.9fr 0.9fr 0.9fr auto;
+  gap:16px;
+  align-items:center;
+  padding:18px 0;
+  border-bottom:1px solid var(--border);
+}
+.rental-row:last-child{border-bottom:0}
+.rental-row--head{
+  padding:12px 0;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--slate);
+  background:var(--surface-alt);
+  padding-inline:12px;
+}
+.rental-row__name{
+  font-family:var(--serif);
+  font-size:21px;
+  font-weight:400;
+  line-height:1.2;
+  color:var(--ink);
+}
+.rental-row__meta{
+  font-size:16px;
+  font-weight:400;
+  color:var(--slate);
+}
+.rental-row__price{
+  font-size:20px;
+  font-weight:600;
+  color:var(--accent);
+  white-space:nowrap;
+}
+.rental-row__cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:38px;
+  padding:0 14px;
+  border:1.5px solid var(--ink);
+  border-radius:2px;
+  font-size:13px;
+  font-weight:500;
+  color:var(--ink);
+  white-space:nowrap;
+  transition:background 0.18s ease,color 0.18s ease;
+}
+.rental-row__cta:hover{
+  background:var(--ink);
+  color:var(--bg);
+}
+
+/* Contáctanos Section */
+.contact-grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr;
+  gap:clamp(28px,5vw,72px);
+  align-items:stretch;
+}
+.office-card{
+  background:var(--surface-alt);
+  border:1px solid var(--border);
+  border-radius:3px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+.office-card__img{
+  width:100%;
+  aspect-ratio:16/10;
+  object-fit:cover;
+  border-bottom:1px solid var(--border);
+}
+.office-facts{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  flex:1;
+}
+.office-fact{
+  padding:18px 20px;
+  border-bottom:1px solid var(--border);
+  border-right:1px solid var(--border);
+}
+.office-fact:nth-child(even){border-right:0}
+.office-fact:nth-last-child(-n+2){border-bottom:0}
+.office-fact__k{
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+.office-fact__v{
+  margin-top:6px;
+  font-size:17px;
+  font-weight:400;
+  line-height:1.45;
+  color:var(--ink);
+  word-break:break-word;
+}
+.office-fact__v a:hover{color:var(--accent)}
+
+.form-box{
+  background:var(--surface-alt);
+  border:1px solid var(--border);
+  border-radius:3px;
+  padding:clamp(24px,3.2vw,38px);
+}
+.form-box__head{
+  padding-bottom:18px;
+  border-bottom:1px solid var(--border);
+  margin-bottom:24px;
+}
+.form-box__head h3{
+  margin-top:8px;
+  font-family:var(--serif);
+  font-size:clamp(1.55rem,2vw,1.9rem);
+  font-weight:400;
+  line-height:1.2;
+  color:var(--ink);
+}
+.form-box__ctx{
+  display:none;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 14px;
+  margin-bottom:20px;
+  border:1px solid var(--accent);
+  border-radius:2px;
+  background:var(--bg);
+  font-size:14px;
+  font-weight:500;
+  color:var(--ink);
+}
+.form-box__ctx.is-on{display:flex}
+.form-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.field{margin-bottom:18px}
+.field label{
+  display:block;
+  margin-bottom:7px;
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--slate);
+}
+.field input,.field select,.field textarea{
+  width:100%;
+  padding:11px 14px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:2px;
+  color:var(--ink);
+  font-size:16px;
+  font-weight:400;
+  outline:none;
+  transition:border-color 0.18s ease;
+  appearance:none;
+}
+.field textarea{
+  min-height:104px;
+  resize:vertical;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  border-color:var(--ink);
+}
+.field.is-invalid input,.field.is-invalid textarea{
+  border-color:#9B2C2C;
+}
+.field__err{
+  display:none;
+  margin-top:6px;
+  font-size:13px;
+  font-weight:500;
+  color:#9B2C2C;
+}
+.field.is-invalid .field__err{display:block}
+.form-actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:10px;
+}
+.form-actions .btn-arch{flex:1;min-width:170px}
+.form-status{
+  display:none;
+  margin-top:18px;
+  padding:14px 16px;
+  border:1px solid var(--ink);
+  border-radius:2px;
+  background:var(--bg);
+  font-size:15px;
+  line-height:1.5;
+  color:var(--ink);
+}
+.form-status.is-on{display:block}
+
+/* Footer */
+footer.footer{
+  max-width:1440px;
+  margin-inline:auto;
+  padding:36px clamp(20px,3.5vw,48px) 44px;
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:24px;
+  flex-wrap:wrap;
+  font-size:14px;
+  color:var(--slate);
+}
+.footer__links{
+  display:flex;
+  gap:24px;
+  flex-wrap:wrap;
+}
+.footer__links a{
+  font-weight:500;
+  color:var(--ink);
+}
+.footer__links a:hover{color:var(--accent)}
+
+/* ============================================================
+   RESPONSIVE RULES
+   ============================================================ */
+@media (max-width:1040px){
+  .asym-head,.vender-media,.alquilar-layout,.contact-grid{
+    grid-template-columns:1fr;
+  }
+  .process-grid{
+    grid-template-columns:1fr;
+  }
+  .process-col,.process-col:nth-child(2),.process-col:last-child{
+    padding:24px 0;
+    border-right:0;
+    border-bottom:1px solid var(--border);
+  }
+  .process-col:last-child{border-bottom:0}
+}
+
+@media (max-width:960px){
+  .nav__cluster{display:none}
+  .nav__burger{display:inline-flex}
+  .rental-row{grid-template-columns:1fr 1fr;gap:10px}
+  .rental-row--head{display:none}
+  .office-facts{grid-template-columns:1fr}
+  .office-fact{border-right:0}
+  .office-fact:nth-last-child(-n+2){border-bottom:1px solid var(--border)}
+  .office-fact:last-child{border-bottom:0}
+  .form-row{grid-template-columns:1fr}
+  .card__head{flex-direction:column;gap:2px;padding-top:6px;padding-bottom:5px}
+  .card__title{font-size:15.5px;line-height:1.15}
+  .card__sub{font-size:12.5px}
+  .card__price{font-size:15px}
+  .card__specs{padding:5px 0 6px;font-size:12.5px}
+  .card__btn{min-height:30px;font-size:12.5px;padding:0 6px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .scroll-cue__line::after{animation:none}
+  header.nav{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- FIXED HEADER — SINGLE BASELINE, AAA CONTRAST -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#story" aria-label="LA TEVA IMMOBILIÀRIA — Inicio">
+      <span class="nav__brand-main">LA TEVA</span>
+      <span class="nav__brand-sub">IMMOBILIÀRIA</span>
+    </a>
+
+    <div class="nav__cluster">
+      <nav class="nav__links" aria-label="Navegación principal">
+        <a class="nav__link is-active" href="#story" data-nav="inicio" data-i18n="nav_inicio">Inicio</a>
+        <a class="nav__link" href="#vender" data-nav="vender" data-i18n="nav_vender">Vender</a>
+        <a class="nav__link" href="#alquilar" data-nav="alquilar" data-i18n="nav_alquilar">Alquilar</a>
+        <a class="nav__link" href="#contactanos" data-nav="contactanos" data-i18n="nav_contactanos">Contáctanos</a>
+      </nav>
+
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar idioma entre Español y Catalán">
+        <span class="is-on" data-lang-opt="es">ES</span>
+        <span aria-hidden="true">/</span>
+        <span data-lang-opt="cat">CAT</span>
+      </button>
+
+      <a class="nav__cta" href="#contactanos" id="navValBtn" data-i18n="nav_cta">Valoración 24h</a>
+    </div>
+
+    <button class="nav__burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M2 4.5h12M2 8h12M2 11.5h12" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE DRAWER -->
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <nav class="mobile-drawer__links" aria-label="Menú móvil">
+    <a href="#story" data-nav="inicio" data-i18n="nav_inicio">Inicio</a>
+    <a href="#vender" data-nav="vender" data-i18n="nav_vender">Vender</a>
+    <a href="#alquilar" data-nav="alquilar" data-i18n="nav_alquilar">Alquilar</a>
+    <a href="#contactanos" data-nav="contactanos" data-i18n="nav_contactanos">Contáctanos</a>
+  </nav>
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div style="display:flex;gap:12px;align-items:center">
+      <button class="lang-toggle" id="langToggleMob" type="button" style="flex:1;justify-content:center;border:1.5px solid var(--ink);min-height:42px;border-radius:3px;padding:0">
+        <span class="is-on" data-lang-opt="es">ES</span>&nbsp;/&nbsp;<span data-lang-opt="cat">CAT</span>
+      </button>
+      <a class="nav__cta" href="#contactanos" id="mobValBtn" style="flex:1.5;min-height:42px" data-i18n="nav_cta">Valoración 24h</a>
+    </div>
+    <div class="mobile-drawer__meta tnum">
+      <span>C/ Joan Güell 152 · 08028 Barcelona</span>
+      <span>936 894 302 · 679 653 882</span>
+    </div>
+  </div>
+</div>
+
+<!-- PART 1 & 2: IMMERSIVE SCROLL-DRIVEN HERO -->
+<main id="story">
+  <div class="stage" id="stage">
+
+    <!-- 1. #view (.sky) -->
+    <div id="view" class="sky">
+      <div id="skyFrame">
+        <img
+          id="heroImg"
+          crossorigin="anonymous"
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261119_114206_b326116b-1b08-4b0a-95c7-e0b20c6986ee.png&w=2048&q=85"
+          alt="Skyline de Barcelona al crepúsculo con torre central"
+          referrerpolicy="no-referrer"
+        >
+        <video
+          id="heroVid"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          crossorigin="anonymous"
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261119_131845_acb065cd-9dea-4e18-8f20-1d2634228a92.mp4"
+          aria-hidden="true"
+        ></video>
+      </div>
+    </div>
+
+    <!-- 2. #head (span#word) -->
+    <div id="head">
+      <span id="word">BARCELONA</span>
+    </div>
+
+    <!-- 3. #tower -->
+    <div id="tower" aria-hidden="true">
+      <div id="towerFrame">
+        <svg id="towerSvg" viewBox="0 0 2048 1360" width="2048" height="1360" preserveAspectRatio="none">
+          <defs>
+            <filter id="crownBlur" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="14"/>
+            </filter>
+            <mask id="towerMask" maskUnits="userSpaceOnUse" x="0" y="0" width="2048" height="1360">
+              <rect x="0" y="0" width="2048" height="1360" fill="#000000"/>
+              <polygon points="978,1222 986,1150 990,700 994,420 990,340 994,316 1054,316 1058,340 1062,420 1065,1000 1068,1200 1074,1222" fill="#ffffff"/>
+              <ellipse cx="1024" cy="322" rx="62" ry="38" fill="#ffffff" filter="url(#crownBlur)"/>
+            </mask>
+          </defs>
+          <image
+            id="towerSvgImg"
+            href="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261119_114206_b326116b-1b08-4b0a-95c7-e0b20c6986ee.png&w=2048&q=85"
+            x="0"
+            y="0"
+            width="2048"
+            height="1360"
+            mask="url(#towerMask)"
+            preserveAspectRatio="none"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <!-- 4. span#script -->
+    <span id="script" data-i18n="hero_eyebrow">LES CORTS</span>
+
+    <!-- 5. .shade -->
+    <div class="shade" aria-hidden="true"></div>
+
+    <!-- 6. #room -->
+    <div id="room" aria-hidden="true">
+      <div id="roomBox">
+        <div class="room-ext room-ext--l"></div>
+        <div class="room-ext room-ext--r"></div>
+        <div class="room-ext room-ext--t"></div>
+        <div class="room-ext room-ext--b"></div>
+        <canvas id="roomCv" width="2048" height="1360"></canvas>
+      </div>
+    </div>
+
+    <div class="scroll-cue" id="scrollCue" aria-hidden="true">
+      <span class="scroll-cue__line"></span>
+      <span data-i18n="scroll_cue">Desliza para entrar</span>
+    </div>
+
+    <!-- 9. Four article.card elements (AAA Limestone Cards) -->
+    <article class="card" id="card0" data-card="0">
+      <div class="card__media">
+        <img src="./Latevainmobiliaria/atico-joan-guell.jpg" alt="Ático Joan Güell en Les Corts" referrerpolicy="no-referrer">
+      </div>
+      <div class="card__head">
+        <div>
+          <h2 class="card__title">Ático Joan Güell</h2>
+          <p class="card__sub" data-i18n="c0_sub">Les Corts · Luminoso</p>
+        </div>
+        <span class="card__price tnum">485.000 €</span>
+      </div>
+      <div class="card__specs tnum">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="2" y="3" width="12" height="10" rx="1" stroke="currentColor" stroke-width="1.25"/>
+          <path d="M2 7h12M8 3v10" stroke="currentColor" stroke-width="1.25"/>
+        </svg>
+        <span data-i18n="c0_specs">3 hab · 2 baños · 115 m²</span>
+      </div>
+      <div class="card__actions">
+        <a class="card__btn card__btn--primary" href="https://wa.me/34679653882?text=Hola%2C%20me%20interesa%20el%20%C3%81tico%20Joan%20G%C3%BCell%20(485.000%20%E2%82%AC)." target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2a6 6 0 0 0-5.2 9l-.6 2.8 2.9-.6A6 6 0 1 0 8 2z" stroke="currentColor" stroke-width="1.25"/></svg>
+          WhatsApp
+        </a>
+        <button class="card__btn card__btn--secondary" type="button" data-inquire="Ático Joan Güell · 485.000 €">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1.25"/><path d="M2.5 4l5.5 4.2L13.5 4" stroke="currentColor" stroke-width="1.25"/></svg>
+          <span data-i18n="btn_mail">Correo</span>
+        </button>
+      </div>
+    </article>
+
+    <article class="card" id="card1" data-card="1">
+      <div class="card__media">
+        <img src="./Latevainmobiliaria/piso-travesera.jpg" alt="Piso Travesera en Les Corts" referrerpolicy="no-referrer">
+      </div>
+      <div class="card__head">
+        <div>
+          <h2 class="card__title">Piso Travesera</h2>
+          <p class="card__sub" data-i18n="c1_sub">Les Corts · Reformado</p>
+        </div>
+        <span class="card__price tnum">395.000 €</span>
+      </div>
+      <div class="card__specs tnum">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="2" y="3" width="12" height="10" rx="1" stroke="currentColor" stroke-width="1.25"/>
+          <path d="M2 7h12M8 3v10" stroke="currentColor" stroke-width="1.25"/>
+        </svg>
+        <span data-i18n="c1_specs">3 hab · 2 baños · 96 m²</span>
+      </div>
+      <div class="card__actions">
+        <a class="card__btn card__btn--primary" href="https://wa.me/34679653882?text=Hola%2C%20me%20interesa%20el%20Piso%20Travesera%20(395.000%20%E2%82%AC)." target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2a6 6 0 0 0-5.2 9l-.6 2.8 2.9-.6A6 6 0 1 0 8 2z" stroke="currentColor" stroke-width="1.25"/></svg>
+          WhatsApp
+        </a>
+        <button class="card__btn card__btn--secondary" type="button" data-inquire="Piso Travesera · 395.000 €">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1.25"/><path d="M2.5 4l5.5 4.2L13.5 4" stroke="currentColor" stroke-width="1.25"/></svg>
+          <span data-i18n="btn_mail">Correo</span>
+        </button>
+      </div>
+    </article>
+
+    <article class="card" id="card2" data-card="2">
+      <div class="card__media">
+        <img src="./Latevainmobiliaria/plaza-joan-guell.jpg" alt="Plaza de aparcamiento Joan Güell 134" referrerpolicy="no-referrer">
+      </div>
+      <div class="card__head">
+        <div>
+          <h2 class="card__title">Plaza Joan Güell 134</h2>
+          <p class="card__sub" data-i18n="c2_sub">Planta -1 · Persiana eléc.</p>
+        </div>
+        <span class="card__price tnum">11.500 €</span>
+      </div>
+      <div class="card__specs tnum">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="11" height="11" rx="1" stroke="currentColor" stroke-width="1.25"/>
+          <path d="M6.2 11V5h2.2a1.8 1.8 0 0 1 0 3.6H6.2" stroke="currentColor" stroke-width="1.25"/>
+        </svg>
+        <span data-i18n="c2_specs">10 m² · Planta -1</span>
+      </div>
+      <div class="card__actions">
+        <a class="card__btn card__btn--primary" href="https://wa.me/34679653882?text=Hola%2C%20me%20interesa%20la%20Plaza%20Joan%20G%C3%BCell%20134%20(11.500%20%E2%82%AC)." target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2a6 6 0 0 0-5.2 9l-.6 2.8 2.9-.6A6 6 0 1 0 8 2z" stroke="currentColor" stroke-width="1.25"/></svg>
+          WhatsApp
+        </a>
+        <button class="card__btn card__btn--secondary" type="button" data-inquire="Plaza Joan Güell 134 · 11.500 €">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1.25"/><path d="M2.5 4l5.5 4.2L13.5 4" stroke="currentColor" stroke-width="1.25"/></svg>
+          <span data-i18n="btn_mail">Correo</span>
+        </button>
+      </div>
+    </article>
+
+    <article class="card" id="card3" data-card="3">
+      <div class="card__media">
+        <img src="./Latevainmobiliaria/plaza-travesera.jpg" alt="Plaza de aparcamiento Travesera" referrerpolicy="no-referrer">
+      </div>
+      <div class="card__head">
+        <div>
+          <h2 class="card__title">Plaza Travesera</h2>
+          <p class="card__sub" data-i18n="c3_sub">Planta -3 · Acceso peatonal</p>
+        </div>
+        <span class="card__price tnum">17.000 €</span>
+      </div>
+      <div class="card__specs tnum">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="11" height="11" rx="1" stroke="currentColor" stroke-width="1.25"/>
+          <path d="M6.2 11V5h2.2a1.8 1.8 0 0 1 0 3.6H6.2" stroke="currentColor" stroke-width="1.25"/>
+        </svg>
+        <span data-i18n="c3_specs">9 m² · Planta -3</span>
+      </div>
+      <div class="card__actions">
+        <a class="card__btn card__btn--primary" href="https://wa.me/34679653882?text=Hola%2C%20me%20interesa%20la%20Plaza%20Travesera%20(17.000%20%E2%82%AC)." target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2a6 6 0 0 0-5.2 9l-.6 2.8 2.9-.6A6 6 0 1 0 8 2z" stroke="currentColor" stroke-width="1.25"/></svg>
+          WhatsApp
+        </a>
+        <button class="card__btn card__btn--secondary" type="button" data-inquire="Plaza Travesera · 17.000 €">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1" stroke="currentColor" stroke-width="1.25"/><path d="M2.5 4l5.5 4.2L13.5 4" stroke="currentColor" stroke-width="1.25"/></svg>
+          <span data-i18n="btn_mail">Correo</span>
+        </button>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<!-- EDITORIAL SECTIONS — LIMESTONE #F7F5F0 & INK NAVY #162438 -->
+<div class="sections-wrap">
+
+  <!-- 01 · VENDER -->
+  <section class="section" id="vender">
+    <div class="asym-head">
+      <div>
+        <span class="sec-kicker" data-i18n="vender_kicker">01 · VENDER PROPIEDAD</span>
+        <h1 class="sec-h1" data-i18n="vender_title">Vender con criterio de mercado, sin concesiones.</h1>
+        <p class="sec-lead" data-i18n="vender_lead">En Les Corts cada finca responde a dinámicas distintas. Estudiamos testigos reales cerrados ante notario para fijar un precio que defiende tu patrimonio desde el primer día.</p>
+        <div class="btn-row">
+          <button class="btn-arch btn-arch--primary" type="button" data-open-topic="vender" data-i18n="vender_cta_main">Quiero vender</button>
+          <button class="btn-arch btn-arch--secondary" type="button" data-open-topic="valoracion" data-i18n="vender_cta_sec">Pedir valoración</button>
+        </div>
+      </div>
+
+      <aside class="dossier-box" aria-label="Ficha técnica de Les Corts">
+        <div class="dossier-box__title" data-i18n="dossier_title">Ficha técnica · Les Corts</div>
+        <div class="dossier-row">
+          <span class="dossier-row__k" data-i18n="dos_k1">Plazo de valoración</span>
+          <span class="dossier-row__v tnum">24–48 h</span>
+        </div>
+        <div class="dossier-row">
+          <span class="dossier-row__k" data-i18n="dos_k2">Base de valoración</span>
+          <span class="dossier-row__v dossier-row__v--ink" data-i18n="dos_v2">Testigos notariales</span>
+        </div>
+        <div class="dossier-row">
+          <span class="dossier-row__k" data-i18n="dos_k3">Ámbito de oficina</span>
+          <span class="dossier-row__v dossier-row__v--ink tnum">Les Corts · 08028</span>
+        </div>
+        <div class="dossier-row">
+          <span class="dossier-row__k" data-i18n="dos_k4">Teléfono directo</span>
+          <span class="dossier-row__v tnum">936 894 302</span>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Horizontal 3-Column Process Grid -->
+    <div class="process-grid">
+      <div class="process-col">
+        <span class="process-col__num tnum">01</span>
+        <h3 data-i18n="v_s1_t">Visita técnica</h3>
+        <p data-i18n="v_s1_p">Revisamos orientación, estado de la finca y operaciones recientes cerradas en tu misma manzana.</p>
+      </div>
+      <div class="process-col">
+        <span class="process-col__num tnum">02</span>
+        <h3 data-i18n="v_s2_t">Valoración escrita en 24–48 h</h3>
+        <p data-i18n="v_s2_p">Recibes un informe concreto con horquilla de precio, plazo estimado y estrategia de salida.</p>
+      </div>
+      <div class="process-col">
+        <span class="process-col__num tnum">03</span>
+        <h3 data-i18n="v_s3_t">Dirección única hasta notaría</h3>
+        <p data-i18n="v_s3_p">Reportaje editorial, filtrado real de compradores, negociación y coordinación documental directa.</p>
+      </div>
+    </div>
+
+    <div class="vender-media">
+      <div class="arch-frame">
+        <img src="./Latevainmobiliaria/vender.jpg" alt="Interior residencial preparado para comercialización en Les Corts" loading="lazy" referrerpolicy="no-referrer">
+      </div>
+      <div class="vender-note">
+        <div>
+          <span class="sec-kicker" data-i18n="vn_kicker">DIRECCIÓN PATRIMONIAL</span>
+          <h2 class="sec-sub" style="margin-top:10px" data-i18n="vn_title">Un único interlocutor en todo el mandato.</h2>
+          <p style="margin-top:12px" data-i18n="vn_body">La misma persona que visita tu vivienda es quien defiende el precio ante cada comprador y coordina la escritura notarial.</p>
+        </div>
+        <div class="vender-stat">
+          <span class="vender-stat__k" data-i18n="vn_stat_k">Trayectoria en el barrio</span>
+          <span class="vender-stat__v tnum" data-i18n="vn_stat_v">Desde 2017</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · ALQUILAR -->
+  <section class="section" id="alquilar">
+    <div class="asym-head">
+      <div>
+        <span class="sec-kicker" data-i18n="alquilar_kicker">02 · ALQUILAR EN LES CORTS</span>
+        <h2 class="sec-h2" data-i18n="alquilar_title">Rentabilidad tranquila y selección rigurosa.</h2>
+        <p class="sec-lead" data-i18n="alquilar_lead">Gestionamos vivienda residencial y plazas de aparcamiento con estudio previo de solvencia, inventario fotográfico y seguimiento completo del contrato.</p>
+      </div>
+      <div style="display:flex;justify-content:flex-start">
+        <button class="btn-arch btn-arch--secondary" type="button" data-open-topic="alquilar" data-i18n="alquilar_cta">Consultar gestión de alquiler</button>
+      </div>
+    </div>
+
+    <div class="alquilar-layout">
+      <div class="rental-table" aria-label="Cartera destacada en Les Corts">
+        <div class="rental-row rental-row--head">
+          <span data-i18n="rt_prop">Inmueble</span>
+          <span data-i18n="rt_zone">Ubicación</span>
+          <span data-i18n="rt_area">Superficie</span>
+          <span data-i18n="rt_price">Importe</span>
+          <span></span>
+        </div>
+        <div class="rental-row">
+          <span class="rental-row__name">Ático Joan Güell</span>
+          <span class="rental-row__meta">Les Corts</span>
+          <span class="rental-row__meta tnum">115 m² · 3 hab</span>
+          <span class="rental-row__price tnum">485.000 €</span>
+          <button class="rental-row__cta" type="button" data-inquire="Ático Joan Güell · 485.000 €" data-i18n="rt_action">Consultar</button>
+        </div>
+        <div class="rental-row">
+          <span class="rental-row__name">Piso Travesera</span>
+          <span class="rental-row__meta">Les Corts</span>
+          <span class="rental-row__meta tnum">96 m² · 3 hab</span>
+          <span class="rental-row__price tnum">395.000 €</span>
+          <button class="rental-row__cta" type="button" data-inquire="Piso Travesera · 395.000 €" data-i18n="rt_action">Consultar</button>
+        </div>
+        <div class="rental-row">
+          <span class="rental-row__name">Plaza Joan Güell 134</span>
+          <span class="rental-row__meta tnum">Planta -1</span>
+          <span class="rental-row__meta tnum">10 m²</span>
+          <span class="rental-row__price tnum">11.500 €</span>
+          <button class="rental-row__cta" type="button" data-inquire="Plaza Joan Güell 134 · 11.500 €" data-i18n="rt_action">Consultar</button>
+        </div>
+        <div class="rental-row">
+          <span class="rental-row__name">Plaza Travesera</span>
+          <span class="rental-row__meta tnum">Planta -3</span>
+          <span class="rental-row__meta tnum">9 m²</span>
+          <span class="rental-row__price tnum">17.000 €</span>
+          <button class="rental-row__cta" type="button" data-inquire="Plaza Travesera · 17.000 €" data-i18n="rt_action">Consultar</button>
+        </div>
+      </div>
+
+      <div class="arch-frame">
+        <img src="./Latevainmobiliaria/alquilar.jpg" alt="Dormitorio residencial gestionado por La Teva Immobiliària" loading="lazy" referrerpolicy="no-referrer" style="aspect-ratio:4/3">
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · CONTÁCTANOS -->
+  <section class="section" id="contactanos">
+    <span class="sec-kicker" data-i18n="contact_kicker">03 · CONTÁCTANOS</span>
+    <h2 class="sec-h2" data-i18n="contact_title">Trato directo en Les Corts.</h2>
+    <p class="sec-lead" data-i18n="contact_lead">Nos encontrarás en nuestra oficina a pie de calle en Joan Güell. Atendemos con cita previa y respuesta directa en menos de 24 horas.</p>
+
+    <div class="contact-grid">
+      <div class="office-card">
+        <img class="office-card__img" src="./Latevainmobiliaria/contactanos.jpg" alt="Oficina y viviendas en Les Corts, Barcelona" loading="lazy" referrerpolicy="no-referrer">
+        <div class="office-facts">
+          <div class="office-fact">
+            <div class="office-fact__k" data-i18n="of_addr_k">Oficina</div>
+            <div class="office-fact__v">C/ Joan Güell 152<br><span class="tnum">08028</span> Barcelona</div>
+          </div>
+          <div class="office-fact">
+            <div class="office-fact__k" data-i18n="of_tel_k">Teléfono</div>
+            <div class="office-fact__v tnum">
+              <a href="tel:+34936894302">936 894 302</a><br>
+              <a href="tel:+34679653882">679 653 882</a>
+            </div>
+          </div>
+          <div class="office-fact">
+            <div class="office-fact__k">Email</div>
+            <div class="office-fact__v">
+              <a href="mailto:coordinacio@latevaimmobiliaria.com">coordinacio@latevaimmobiliaria.com</a>
+            </div>
+          </div>
+          <div class="office-fact">
+            <div class="office-fact__k" data-i18n="of_hours_k">Horario</div>
+            <div class="office-fact__v tnum" data-i18n="of_hours_v">L–J · 10:00–14:00 / 16:00–19:30<br>V · 10:00–14:00</div>
+          </div>
+        </div>
+      </div>
+
+      <form class="form-box" id="contactForm" novalidate>
+        <div class="form-box__head">
+          <span class="sec-kicker" data-i18n="form_kicker">CONSULTA DIRECTA</span>
+          <h3 data-i18n="form_title">Solicita información o valoración</h3>
+        </div>
+
+        <div class="form-box__ctx" id="formCtx">
+          <span id="formCtxText"></span>
+          <button type="button" id="formCtxClear" aria-label="Quitar selección" style="font-size:14px;font-weight:600;color:var(--ink)">✕</button>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="fNombre" data-i18n="f_name">Nombre</label>
+            <input id="fNombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required>
+            <span class="field__err" data-i18n="f_name_err">Introduce tu nombre</span>
+          </div>
+          <div class="field">
+            <label for="fTelefono" data-i18n="f_tel">Teléfono</label>
+            <input id="fTelefono" name="telefono" type="tel" placeholder="600 000 000" autocomplete="tel" class="tnum">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="fEmail">Email</label>
+          <input id="fEmail" name="email" type="email" placeholder="nombre@correo.com" autocomplete="email" required>
+          <span class="field__err" data-i18n="f_email_err">Introduce un email válido</span>
+        </div>
+
+        <div class="field">
+          <label for="fInteres" data-i18n="f_interest">Motivo</label>
+          <select id="fInteres" name="interes">
+            <option value="valoracion" data-i18n="opt_val">Valoración gratuita 24h</option>
+            <option value="comprar" data-i18n="opt_buy">Comprar vivienda o plaza</option>
+            <option value="alquilar" data-i18n="opt_rent">Alquilar propiedad</option>
+            <option value="vender" data-i18n="opt_sell">Vender mi propiedad</option>
+            <option value="info" data-i18n="opt_info">Información general</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fMensaje" data-i18n="f_msg">Mensaje</label>
+          <textarea id="fMensaje" name="mensaje" placeholder="Indícanos referencia o detalles de tu propiedad..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn-arch btn-arch--primary" type="submit" data-i18n="f_submit">Enviar por correo</button>
+          <a class="btn-arch btn-arch--secondary" id="waDirectBtn" href="https://wa.me/34679653882" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+
+        <div class="form-status" id="formStatus" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- QUIET ARCHITECTURAL FOOTER -->
+  <footer class="footer">
+    <span>© 2026 LA TEVA IMMOBILIÀRIA · Les Corts, Barcelona</span>
+    <div class="footer__links">
+      <a href="#story" data-i18n="nav_inicio">Inicio</a>
+      <a href="#vender" data-i18n="nav_vender">Vender</a>
+      <a href="#alquilar" data-i18n="nav_alquilar">Alquilar</a>
+      <a href="#contactanos" data-i18n="nav_contactanos">Contáctanos</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const W_IMG = 2048;
+  const H_IMG = 1360;
+  const WIN_CX = 1025;
+  const WIN_CY = 561.5;
+
+  const HERO_URL = 'https://images.higgs.ai/?default=1&output=webp&url=' + encodeURIComponent('https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261119_114206_b326116b-1b08-4b0a-95c7-e0b20c6986ee.png') + '&w=2048&q=85';
+  const ROOM_URL = 'https://images.higgs.ai/?default=1&output=webp&url=' + encodeURIComponent('https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261119_114205_7235737c-137f-49d3-b967-ff0d65b5c4d3.png') + '&w=2048&q=85';
+
+  const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const smoothstep = (a, b, v) => {
+    const t = clamp((v - a) / (b - a || 1), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  const easeOutCubic = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+
+  /* ============================================================
+     FRITSCH–CARLSON MONOTONE CUBIC INTERPOLATOR (8.95–10.75, lnS: 1.93 → 0)
+     ============================================================ */
+  const PULL_XS = [8.95, 9.35, 9.85, 10.35, 10.75];
+  const PULL_YS = [1.93, 1.66, 0.94, 0.24, 0.0];
+
+  function createFritschCarlson(xs, ys) {
+    const n = xs.length;
+    const dxs = new Array(n - 1);
+    const ms = new Array(n - 1);
+    for (let i = 0; i < n - 1; i++) {
+      dxs[i] = xs[i + 1] - xs[i];
+      ms[i] = (ys[i + 1] - ys[i]) / dxs[i];
+    }
+    const c1 = new Array(n);
+    c1[0] = ms[0];
+    for (let i = 1; i < n - 1; i++) {
+      if (ms[i - 1] * ms[i] <= 0) {
+        c1[i] = 0;
+      } else {
+        const common = dxs[i - 1] + dxs[i];
+        c1[i] = (3 * common) / ((common + dxs[i]) / ms[i - 1] + (common + dxs[i - 1]) / ms[i]);
+      }
+    }
+    c1[n - 1] = ms[n - 2];
+
+    const c2 = new Array(n - 1);
+    const c3 = new Array(n - 1);
+    for (let i = 0; i < n - 1; i++) {
+      const invDx = 1 / dxs[i];
+      const common = c1[i] + c1[i + 1] - 2 * ms[i];
+      c2[i] = (ms[i] - c1[i] - common) * invDx;
+      c3[i] = common * invDx * invDx;
+    }
+
+    return function evalSpline(x) {
+      if (x <= xs[0]) return ys[0];
+      if (x >= xs[n - 1]) return ys[n - 1];
+      let i = 0;
+      while (i < n - 2 && x > xs[i + 1]) i++;
+      const diff = x - xs[i];
+      return ys[i] + c1[i] * diff + c2[i] * diff * diff + c3[i] * diff * diff * diff;
+    };
+  }
+  const evalPullLnS = createFritschCarlson(PULL_XS, PULL_YS);
+
+  /* ============================================================
+     DOM REFERENCES
+     ============================================================ */
+  const navEl = document.getElementById('nav');
+  const storyEl = document.getElementById('story');
+  const skyFrame = document.getElementById('skyFrame');
+  const towerFrame = document.getElementById('towerFrame');
+  const heroImg = document.getElementById('heroImg');
+  const towerSvgImg = document.getElementById('towerSvgImg');
+  const heroVid = document.getElementById('heroVid');
+  const wordEl = document.getElementById('word');
+  const scriptEl = document.getElementById('script');
+  const shadeEl = document.querySelector('.shade');
+  const roomEl = document.getElementById('room');
+  const roomBox = document.getElementById('roomBox');
+  const roomCv = document.getElementById('roomCv');
+  const scrollCue = document.getElementById('scrollCue');
+  const cards = [0, 1, 2, 3].map(i => document.getElementById('card' + i));
+
+  /* ============================================================
+     HERO & CHROMA-KEYED ROOM PLATE SETUP
+     ============================================================ */
+  heroImg.addEventListener('error', () => {
+    if (!heroImg.dataset.fallback) {
+      heroImg.dataset.fallback = '1';
+      heroImg.src = './hero.jpg';
+      towerSvgImg.setAttribute('href', './hero.jpg');
+    }
+  });
+
+  function renderFallbackRoom(ctx) {
+    ctx.clearRect(0, 0, W_IMG, H_IMG);
+    ctx.fillStyle = '#14181F';
+    ctx.fillRect(0, 0, W_IMG, 175);
+    ctx.fillRect(0, 948, W_IMG, H_IMG - 948);
+    ctx.fillRect(0, 175, 523, 773);
+    ctx.fillRect(1527, 175, W_IMG - 1527, 773);
+    ctx.fillStyle = '#1E242E';
+    ctx.fillRect(834, 175, 20, 773);
+    ctx.fillRect(1200, 175, 20, 773);
+    ctx.fillStyle = '#1A2029';
+    ctx.fillRect(490, 735, 1068, 125);
+    ctx.strokeStyle = '#2A3340';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(523, 175, 1004, 773);
+  }
+
+  function processRoomPlate(img) {
+    const ctx = roomCv.getContext('2d', { willReadFrequently: true });
+    if (!ctx) return;
+    ctx.clearRect(0, 0, W_IMG, H_IMG);
+    ctx.drawImage(img, 0, 0, W_IMG, H_IMG);
+    try {
+      const frame = ctx.getImageData(0, 0, W_IMG, H_IMG);
+      const data = frame.data;
+      for (let y = 0; y < H_IMG; y++) {
+        const inWinY = y >= 165 && y <= 958;
+        const rowOff = y * W_IMG;
+        for (let x = 0; x < W_IMG; x++) {
+          const i = (rowOff + x) * 4;
+          let r = data[i];
+          let g = data[i + 1];
+          let b = data[i + 2];
+
+          if (inWinY && x >= 512 && x <= 1538) {
+            const maxRB = r > b ? r : b;
+            const excess = g - maxRB;
+            if (g > 96 && excess > 22) {
+              if (excess > 58) {
+                data[i + 3] = 0;
+                continue;
+              }
+              const alphaFactor = 1 - (excess - 22) / 36;
+              data[i + 3] = Math.max(0, Math.min(255, Math.round(data[i + 3] * alphaFactor)));
+              g = Math.min(g, maxRB);
+            }
+          }
+          data[i] = r;
+          data[i + 1] = g;
+          data[i + 2] = b;
+        }
+      }
+      ctx.putImageData(frame, 0, 0);
+    } catch (_e) {
+      renderFallbackRoom(ctx);
+    }
+  }
+
+  const roomLoader = new Image();
+  roomLoader.crossOrigin = 'anonymous';
+  roomLoader.onload = () => processRoomPlate(roomLoader);
+  roomLoader.onerror = () => {
+    const ctx = roomCv.getContext('2d');
+    if (ctx) renderFallbackRoom(ctx);
+  };
+  roomLoader.src = ROOM_URL;
+
+  /* ============================================================
+     MEASURETEXT INK METRICS & RESPONSIVE GEOMETRY
+     ============================================================ */
+  const measureCtx = document.createElement('canvas').getContext('2d');
+  let L = {
+    vw: 1440,
+    vh: 900,
+    s: 1,
+    sc: 1,
+    g: 36,
+    sEnd: 0.703125,
+    wordFs: 160,
+    wordY: 290,
+    scriptFs: 13,
+    scriptY: 260,
+    portrait: false,
+    cardsCompact: false,
+    cardW: 304,
+    navH: 52,
+    row0H: 260,
+    row1H: 260,
+    compactGap: 8
+  };
+
+  function computeLayout() {
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const navH = navEl ? navEl.offsetHeight || 52 : 52;
+    const s = Math.min(vw / 1440, vh / 900);
+    const sc = clamp(s, 0.78, 1.15);
+    const g = clamp(vw * 0.025, 14, 40);
+    const portrait = vw < vh * 1.05;
+
+    const coverScale = Math.max(vw / W_IMG, vh / H_IMG);
+    const sEnd = portrait || vw < 980
+      ? Math.min(coverScale, (vw * 0.96) / 1060)
+      : coverScale;
+
+    let wordFs = Math.round(vw * 0.125);
+    if (measureCtx) {
+      const refSize = 200;
+      measureCtx.font = '400 ' + refSize + 'px "Seraphine", Georgia, serif';
+      const metrics = measureCtx.measureText('BARCELONA');
+      const adjustedW = metrics.width - refSize * 0.015 * 8;
+      const targetW = portrait ? vw * 0.88 : vw * 0.82;
+      wordFs = clamp(Math.round((targetW / (adjustedW || 1)) * refSize), 44, 224);
+    }
+
+    const skyScale = coverScale;
+    const skyOffsetY = (vh - H_IMG * skyScale) * 0.5;
+    const crownScreenY = skyOffsetY + 316 * skyScale;
+    const wordY = portrait
+      ? clamp(crownScreenY + wordFs * 0.45, navH + 52, vh * 0.42)
+      : clamp(crownScreenY + 34 * skyScale, navH + 54, vh * 0.41);
+
+    const scriptFs = Math.max(13, Math.round(13 * clamp(s, 1, 1.15)));
+    const scriptY = wordY - scriptFs - Math.max(14, 18 * sc);
+
+    const baseCardW = Math.round(296 * clamp(sc, 0.86, 1.06));
+    const roomWinW = 1004 * sEnd;
+    const sideSpace = (vw - roomWinW) * 0.5;
+    const cardsCompact = portrait || vw < 980 || sideSpace < baseCardW * 0.78;
+    const cardW = cardsCompact
+      ? Math.floor((vw - g * 2 - 10) / 2)
+      : Math.min(baseCardW, Math.max(236, Math.floor(sideSpace - g * 0.55)));
+
+    const cardPad = cardsCompact ? 8 : clamp(Math.round(12 * clamp(sc, 0.85, 1.05)), 9, 13);
+    const desktopRowGap = Math.max(12, Math.min(g, 20));
+    const compactGap = 8;
+    const maxCardH = cardsCompact
+      ? Math.floor((vh - Math.max(navH + 8, Math.round(vh * 0.42)) - 12 - compactGap) / 2)
+      : Math.floor((vh - navH - g * 2 - desktopRowGap) / 2);
+
+    cards.forEach(c => {
+      if (!c) return;
+      c.style.width = cardW + 'px';
+      c.style.padding = cardPad + 'px';
+
+      const mediaEl = c.querySelector('.card__media');
+      if (mediaEl) {
+        mediaEl.style.aspectRatio = 'auto';
+        mediaEl.style.height = '0px';
+        const nonMediaH = c.offsetHeight;
+        const maxMediaByRatio = Math.round((cardW - cardPad * 2) * 0.52);
+        const targetMediaH = clamp(maxCardH - nonMediaH, 48, maxMediaByRatio);
+        mediaEl.style.height = targetMediaH + 'px';
+      }
+    });
+
+    const row0H = Math.max(cards[0] ? cards[0].offsetHeight : 180, cards[1] ? cards[1].offsetHeight : 180);
+    const row1H = Math.max(cards[2] ? cards[2].offsetHeight : 180, cards[3] ? cards[3].offsetHeight : 180);
+
+    wordEl.style.fontSize = wordFs + 'px';
+    wordEl.style.top = wordY + 'px';
+    scriptEl.style.fontSize = scriptFs + 'px';
+    scriptEl.style.top = scriptY + 'px';
+
+    L = {
+      vw, vh, s, sc, g, sEnd,
+      wordFs, wordY, scriptFs, scriptY,
+      portrait, cardsCompact, cardW, navH,
+      row0H, row1H, compactGap
+    };
+  }
+
+  /* ============================================================
+     TIMELINE 1 (INTRO) + TIMELINE 2 (SCROLL)
+     ============================================================ */
+  const introStart = performance.now();
+  let lastNow = introStart;
+  let pCur = 0;
+  let introBypassed = false;
+
+  function applySkyTransform(scaleMul, shiftY) {
+    const baseScale = Math.max(L.vw / W_IMG, L.vh / H_IMG);
+    const totalScale = baseScale * scaleMul;
+    const x = L.vw * 0.5 - 1024 * totalScale;
+    const y = L.vh * 0.5 - 640 * totalScale + shiftY;
+    const tf = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0) scale(' + totalScale.toFixed(5) + ')';
+    skyFrame.style.transform = tf;
+    towerFrame.style.transform = tf;
+  }
+
+  function applyRoomTransform(S) {
+    const sc = L.sEnd * S;
+    const targetY = L.cardsCompact ? L.vh * 0.24 : L.vh * 0.52;
+    const x = L.vw * 0.5 - WIN_CX * sc;
+    const y = targetY - WIN_CY * sc;
+    roomBox.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0) scale(' + sc.toFixed(5) + ')';
+  }
+
+  function positionCard(idx, prog) {
+    const card = cards[idx];
+    if (!card) return;
+    const e = easeOutCubic(prog);
+    const live = prog > 0.45;
+    card.classList.toggle('is-live', live);
+    card.style.opacity = e.toFixed(3);
+
+    const g = L.g;
+    if (L.cardsCompact) {
+      const col = idx % 2;
+      const row = Math.floor(idx / 2);
+      const left = g + col * (L.cardW + 10);
+      const bottomBase = row === 1 ? 12 : 12 + L.row1H + L.compactGap;
+      const slideY = (1 - e) * 32;
+      card.style.left = left + 'px';
+      card.style.right = 'auto';
+      card.style.top = 'auto';
+      card.style.bottom = bottomBase + 'px';
+      card.style.transform = 'translate3d(0,' + slideY.toFixed(2) + 'px,0)';
+    } else {
+      const topY = L.navH + g;
+      const bottomY = g;
+      const isRight = idx >= 2;
+      const isBottom = idx === 1 || idx === 3;
+      const slideX = (isRight ? 1 : -1) * (1 - e) * 44;
+
+      if (isRight) {
+        card.style.left = 'auto';
+        card.style.right = g + 'px';
+      } else {
+        card.style.left = g + 'px';
+        card.style.right = 'auto';
+      }
+      if (isBottom) {
+        card.style.top = 'auto';
+        card.style.bottom = bottomY + 'px';
+      } else {
+        card.style.top = topY + 'px';
+        card.style.bottom = 'auto';
+      }
+      card.style.transform = 'translate3d(' + slideX.toFixed(2) + 'px,0,0)';
+    }
+  }
+
+  function renderFrame(now) {
+    const dt = Math.min(0.064, Math.max(0.001, (now - lastNow) / 1000));
+    lastNow = now;
+
+    const travel = Math.max(1, L.vh * 3.4);
+    const scrollY = window.scrollY || document.documentElement.scrollTop || 0;
+    const pRaw = clamp(scrollY / travel, 0, 1);
+
+    if (pRaw > 0.01) introBypassed = true;
+
+    const alpha = 1 - Math.exp(-dt / 0.187);
+    pCur += (pRaw - pCur) * alpha;
+    if (Math.abs(pRaw - pCur) < 0.00025) pCur = pRaw;
+
+    const T = 6.8 + pCur * 6.6;
+
+    if (REDUCED) {
+      navEl.style.opacity = '1';
+      navEl.style.transform = 'none';
+      applySkyTransform(1.0, 0);
+      wordEl.style.opacity = '0';
+      scriptEl.style.opacity = '0';
+      scrollCue.style.opacity = '0';
+      shadeEl.style.opacity = '0';
+      roomEl.style.opacity = '1';
+      applyRoomTransform(1.0);
+      for (let i = 0; i < 4; i++) positionCard(i, 1);
+      return;
+    }
+
+    const tIntro = introBypassed ? 6.5 : (now - introStart) / 1000;
+
+    const navOp = introBypassed ? 1 : smoothstep(1.45, 2.0, tIntro);
+    navEl.style.opacity = navOp.toFixed(3);
+    navEl.style.transform = 'translate3d(0,' + (-6 * (1 - navOp)).toFixed(2) + 'px,0)';
+
+    const panProgress = introBypassed ? 1 : easeOutCubic(clamp(tIntro / 2.6, 0, 1));
+    const skyRise = introBypassed ? 1 : easeOutCubic(clamp((tIntro - 1.15) / (3.5 - 1.15), 0, 1));
+    const introSkyZoom = lerp(1.14, 1.0, panProgress);
+    const introSkyShift = lerp(-86, 0, skyRise);
+
+    const headRise = introBypassed ? 1 : easeOutCubic(clamp((tIntro - 2.6) / (4.65 - 2.6), 0, 1));
+    const metaReveal = introBypassed ? 1 : easeOutCubic(clamp((tIntro - 3.4) / 0.8, 0, 1));
+
+    const textExit = smoothstep(6.82, 7.42, T);
+    const textAlpha = 1 - textExit;
+
+    const headOp = headRise * textAlpha;
+    const headDy = (1 - headRise) * 28 - textExit * 22;
+    wordEl.style.opacity = headOp.toFixed(3);
+    wordEl.style.transform = 'translate3d(-50%,' + headDy.toFixed(2) + 'px,0)';
+
+    const scriptOp = headRise * textAlpha;
+    const scriptDy = (1 - headRise) * 18 - textExit * 16;
+    scriptEl.style.opacity = scriptOp.toFixed(3);
+    scriptEl.style.transform = 'translate3d(-50%,' + scriptDy.toFixed(2) + 'px,0)';
+
+    const cueOp = metaReveal * (1 - smoothstep(6.8, 7.1, T));
+    scrollCue.style.opacity = cueOp.toFixed(3);
+
+    const pushT = smoothstep(7.5, 8.35, T);
+    const pullLnS = evalPullLnS(T);
+    const S = Math.exp(pullLnS);
+
+    const pullSkyRatio = lerp(0.56, 1.08, 1 - pullLnS / 1.93);
+    const skyScaleMul = T < 8.95
+      ? introSkyZoom * (1 + pushT * 0.09)
+      : 1.09 * pullSkyRatio;
+    const skyShiftY = T < 8.95
+      ? introSkyShift
+      : lerp(0, -34 * L.sEnd, 1 - pullLnS / 1.93);
+
+    applySkyTransform(skyScaleMul, skyShiftY);
+
+    const roomFade = smoothstep(8.7, 9.2, T);
+    shadeEl.style.opacity = (1 - roomFade * 0.85).toFixed(3);
+    roomEl.style.opacity = roomFade.toFixed(3);
+    applyRoomTransform(S);
+
+    const windows = [
+      [10.70, 11.25],
+      [11.00, 11.55],
+      [11.30, 11.85],
+      [11.60, 12.20]
+    ];
+    for (let i = 0; i < 4; i++) {
+      const pCard = clamp((T - windows[i][0]) / (windows[i][1] - windows[i][0]), 0, 1);
+      positionCard(i, pCard);
+    }
+
+    requestAnimationFrame(renderFrame);
+  }
+
+  /* ============================================================
+     ACTIVE NAV & MOBILE DRAWER
+     ============================================================ */
+  const navLinks = Array.from(document.querySelectorAll('[data-nav]'));
+  const secTargets = [
+    { key: 'inicio', el: storyEl },
+    { key: 'vender', el: document.getElementById('vender') },
+    { key: 'alquilar', el: document.getElementById('alquilar') },
+    { key: 'contactanos', el: document.getElementById('contactanos') }
+  ];
+
+  function updateActiveNav() {
+    const mid = (window.scrollY || 0) + window.innerHeight * 0.35;
+    let active = 'inicio';
+    for (const s of secTargets) {
+      if (s.el && mid >= s.el.offsetTop) active = s.key;
+    }
+    navLinks.forEach(a => a.classList.toggle('is-active', a.dataset.nav === active));
+  }
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+  const burger = document.getElementById('burger');
+  const drawer = document.getElementById('mobileDrawer');
+  function setDrawer(open) {
+    drawer.classList.toggle('is-open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    burger.setAttribute('aria-expanded', String(open));
+  }
+  if (burger && drawer) {
+    burger.addEventListener('click', () => setDrawer(!drawer.classList.contains('is-open')));
+    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+  }
+
+  /* ============================================================
+     LANGUAGE TOGGLE (ES / CAT)
+     ============================================================ */
+  const DICT = {
+    es: {
+      nav_inicio: 'Inicio',
+      nav_vender: 'Vender',
+      nav_alquilar: 'Alquilar',
+      nav_contactanos: 'Contáctanos',
+      nav_cta: 'Valoración 24h',
+      hero_eyebrow: 'LES CORTS',
+      scroll_cue: 'Desliza para entrar',
+      c0_sub: 'Les Corts · Luminoso',
+      c0_specs: '3 hab · 2 baños · 115 m²',
+      c1_sub: 'Les Corts · Reformado',
+      c1_specs: '3 hab · 2 baños · 96 m²',
+      c2_sub: 'Planta -1 · Persiana eléc.',
+      c2_specs: '10 m² · Planta -1',
+      c3_sub: 'Planta -3 · Acceso peatonal',
+      c3_specs: '9 m² · Planta -3',
+      btn_mail: 'Correo',
+      vender_kicker: '01 · VENDER PROPIEDAD',
+      vender_title: 'Vender con criterio de mercado, sin concesiones.',
+      vender_lead: 'En Les Corts cada finca responde a dinámicas distintas. Estudiamos testigos reales cerrados ante notario para fijar un precio que defiende tu patrimonio desde el primer día.',
+      vender_cta_main: 'Quiero vender',
+      vender_cta_sec: 'Pedir valoración',
+      dossier_title: 'Ficha técnica · Les Corts',
+      dos_k1: 'Plazo de valoración',
+      dos_k2: 'Base de valoración',
+      dos_v2: 'Testigos notariales',
+      dos_k3: 'Ámbito de oficina',
+      dos_k4: 'Teléfono directo',
+      v_s1_t: 'Visita técnica',
+      v_s1_p: 'Revisamos orientación, estado de la finca y operaciones recientes cerradas en tu misma manzana.',
+      v_s2_t: 'Valoración escrita en 24–48 h',
+      v_s2_p: 'Recibes un informe concreto con horquilla de precio, plazo estimado y estrategia de salida.',
+      v_s3_t: 'Dirección única hasta notaría',
+      v_s3_p: 'Reportaje editorial, filtrado real de compradores, negociación y coordinación documental directa.',
+      vn_kicker: 'DIRECCIÓN PATRIMONIAL',
+      vn_title: 'Un único interlocutor en todo el mandato.',
+      vn_body: 'La misma persona que visita tu vivienda es quien defiende el precio ante cada comprador y coordina la escritura notarial.',
+      vn_stat_k: 'Trayectoria en el barrio',
+      vn_stat_v: 'Desde 2017',
+      alquilar_kicker: '02 · ALQUILAR EN LES CORTS',
+      alquilar_title: 'Rentabilidad tranquila y selección rigurosa.',
+      alquilar_lead: 'Gestionamos vivienda residencial y plazas de aparcamiento con estudio previo de solvencia, inventario fotográfico y seguimiento completo del contrato.',
+      rt_prop: 'Inmueble',
+      rt_zone: 'Ubicación',
+      rt_area: 'Superficie',
+      rt_price: 'Importe',
+      rt_action: 'Consultar',
+      alquilar_cta: 'Consultar gestión de alquiler',
+      contact_kicker: '03 · CONTÁCTANOS',
+      contact_title: 'Trato directo en Les Corts.',
+      contact_lead: 'Nos encontrarás en nuestra oficina a pie de calle en Joan Güell. Atendemos con cita previa y respuesta directa en menos de 24 horas.',
+      of_addr_k: 'Oficina',
+      of_tel_k: 'Teléfono',
+      of_hours_k: 'Horario',
+      of_hours_v: 'L–J · 10:00–14:00 / 16:00–19:30<br>V · 10:00–14:00',
+      form_kicker: 'CONSULTA DIRECTA',
+      form_title: 'Solicita información o valoración',
+      f_name: 'Nombre',
+      f_name_err: 'Introduce tu nombre',
+      f_tel: 'Teléfono',
+      f_email_err: 'Introduce un email válido',
+      f_interest: 'Motivo',
+      opt_val: 'Valoración gratuita 24h',
+      opt_buy: 'Comprar vivienda o plaza',
+      opt_rent: 'Alquilar propiedad',
+      opt_sell: 'Vender mi propiedad',
+      opt_info: 'Información general',
+      f_msg: 'Mensaje',
+      f_submit: 'Enviar por correo'
+    },
+    cat: {
+      nav_inicio: 'Inici',
+      nav_vender: 'Vendre',
+      nav_alquilar: 'Llogar',
+      nav_contactanos: "Contacta'ns",
+      nav_cta: 'Valoració 24h',
+      hero_eyebrow: 'LES CORTS',
+      scroll_cue: 'Llisca per entrar',
+      c0_sub: 'Les Corts · Lluminós',
+      c0_specs: '3 hab · 2 banys · 115 m²',
+      c1_sub: 'Les Corts · Reformat',
+      c1_specs: '3 hab · 2 banys · 96 m²',
+      c2_sub: 'Planta -1 · Persiana elèc.',
+      c2_specs: '10 m² · Planta -1',
+      c3_sub: 'Planta -3 · Accés per a vianants',
+      c3_specs: '9 m² · Planta -3',
+      btn_mail: 'Correu',
+      vender_kicker: '01 · VENDRE PROPIETAT',
+      vender_title: 'Vendre amb criteri de mercat, sense concessions.',
+      vender_lead: 'A Les Corts cada finca respon a dinàmiques diferents. Estudiem testimonis reals tancats davant notari per fixar un preu que defensa el teu patrimoni des del primer dia.',
+      vender_cta_main: 'Vull vendre',
+      vender_cta_sec: 'Demanar valoració',
+      dossier_title: 'Fitxa tècnica · Les Corts',
+      dos_k1: 'Termini de valoració',
+      dos_k2: 'Base de valoració',
+      dos_v2: 'Testimonis notarials',
+      dos_k3: "Àmbit d'oficina",
+      dos_k4: 'Telèfon directe',
+      v_s1_t: 'Visita tècnica',
+      v_s1_p: 'Revisem orientació, estat de la finca i operacions recents tancades a la mateixa illa de cases.',
+      v_s2_t: 'Valoració escrita en 24–48 h',
+      v_s2_p: 'Reps un informe concret amb forquilla de preu, termini estimat i estratègia de sortida.',
+      v_s3_t: 'Direcció única fins a notaria',
+      v_s3_p: 'Reportatge editorial, filtratge real de compradors, negociació i coordinació documental directa.',
+      vn_kicker: 'DIRECCIÓ PATRIMONIAL',
+      vn_title: 'Un únic interlocutor en tot el mandat.',
+      vn_body: "La mateixa persona que visita el teu habitatge és qui defensa el preu davant cada comprador i coordina l'escriptura notarial.",
+      vn_stat_k: 'Trajectòria al barri',
+      vn_stat_v: 'Des de 2017',
+      alquilar_kicker: '02 · LLOGAR A LES CORTS',
+      alquilar_title: 'Rendibilitat tranquil·la i selecció rigorosa.',
+      alquilar_lead: 'Gestionem habitatge residencial i places d’aparcament amb estudi previ de solvència, inventari fotogràfic i seguiment complet del contracte.',
+      rt_prop: 'Immoble',
+      rt_zone: 'Ubicació',
+      rt_area: 'Superfície',
+      rt_price: 'Import',
+      rt_action: 'Consultar',
+      alquilar_cta: 'Consultar gestió de lloguer',
+      contact_kicker: "03 · CONTACTA'NS",
+      contact_title: 'Tracte directe a Les Corts.',
+      contact_lead: 'Ens trobaràs a la nostra oficina a peu de carrer a Joan Güell. Atenem amb cita prèvia i resposta directa en menys de 24 hores.',
+      of_addr_k: 'Oficina',
+      of_tel_k: 'Telèfon',
+      of_hours_k: 'Horari',
+      of_hours_v: 'Dl–Dj · 10:00–14:00 / 16:00–19:30<br>Dv · 10:00–14:00',
+      form_kicker: 'CONSULTA DIRECTA',
+      form_title: 'Sol·licita informació o valoració',
+      f_name: 'Nom',
+      f_name_err: 'Introdueix el teu nom',
+      f_tel: 'Telèfon',
+      f_email_err: 'Introdueix un email vàlid',
+      f_interest: 'Motiu',
+      opt_val: 'Valoració gratuïta 24h',
+      opt_buy: 'Comprar habitatge o plaça',
+      opt_rent: 'Llogar propietat',
+      opt_sell: 'Vendre la meva propietat',
+      opt_info: 'Informació general',
+      f_msg: 'Missatge',
+      f_submit: 'Enviar per correu'
+    }
+  };
+
+  let lang = 'es';
+  function setLang(next) {
+    lang = next;
+    document.documentElement.lang = next === 'cat' ? 'ca' : 'es';
+    const d = DICT[next];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.dataset.i18n;
+      if (d[k] !== undefined) {
+        if (k === 'of_hours_v') el.innerHTML = d[k];
+        else el.textContent = d[k];
+      }
+    });
+    document.querySelectorAll('[data-lang-opt]').forEach(sp => {
+      sp.classList.toggle('is-on', sp.dataset.langOpt === next);
+    });
+  }
+  ['langToggle', 'langToggleMob'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener('click', () => setLang(lang === 'es' ? 'cat' : 'es'));
+  });
+
+  /* ============================================================
+     INTERACTIVE INQUIRY & VALIDATION
+     ============================================================ */
+  const contactSection = document.getElementById('contactanos');
+  const form = document.getElementById('contactForm');
+  const formCtx = document.getElementById('formCtx');
+  const formCtxText = document.getElementById('formCtxText');
+  const formCtxClear = document.getElementById('formCtxClear');
+  const fInteres = document.getElementById('fInteres');
+  const fMensaje = document.getElementById('fMensaje');
+  const fNombre = document.getElementById('fNombre');
+  const fEmail = document.getElementById('fEmail');
+  const fTelefono = document.getElementById('fTelefono');
+  const formStatus = document.getElementById('formStatus');
+  const waDirectBtn = document.getElementById('waDirectBtn');
+
+  function syncWaLink() {
+    const txt = (fMensaje && fMensaje.value.trim()) || 'Hola, me gustaría recibir información de La Teva Immobiliària.';
+    if (waDirectBtn) waDirectBtn.href = 'https://wa.me/34679653882?text=' + encodeURIComponent(txt);
+  }
+
+  function jumpToContact(topic, refLabel) {
+    if (fInteres && topic) fInteres.value = topic;
+    if (refLabel && formCtx && formCtxText) {
+      formCtx.classList.add('is-on');
+      formCtxText.textContent = (lang === 'cat' ? 'Referència seleccionada: ' : 'Referencia seleccionada: ') + refLabel;
+      if (fMensaje) {
+        fMensaje.value = (lang === 'cat'
+          ? 'Hola, m’interessa rebre més informació sobre: '
+          : 'Hola, me interesa recibir más información sobre: ') + refLabel + '.';
+      }
+    } else if (topic === 'valoracion' && fMensaje && !fMensaje.value.trim()) {
+      fMensaje.value = lang === 'cat'
+        ? 'Hola, vull sol·licitar una valoració gratuïta en 24h a Les Corts.'
+        : 'Hola, quiero solicitar una valoración gratuita en 24h en Les Corts.';
+    } else if (topic === 'vender' && fMensaje && !fMensaje.value.trim()) {
+      fMensaje.value = lang === 'cat'
+        ? 'Hola, vull vendre la meva propietat a Les Corts i concertar una visita tècnica.'
+        : 'Hola, quiero vender mi propiedad en Les Corts y concertar una visita técnica.';
+    }
+    syncWaLink();
+    if (contactSection) contactSection.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth' });
+    setTimeout(() => { if (fNombre && window.innerWidth > 900) fNombre.focus({ preventScroll: true }); }, 500);
+  }
+
+  document.querySelectorAll('[data-inquire]').forEach(btn => {
+    btn.addEventListener('click', () => jumpToContact('comprar', btn.dataset.inquire));
+  });
+  document.querySelectorAll('[data-open-topic]').forEach(btn => {
+    btn.addEventListener('click', () => jumpToContact(btn.dataset.openTopic, null));
+  });
+  ['navValBtn', 'mobValBtn'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('click', e => {
+      e.preventDefault();
+      setDrawer(false);
+      jumpToContact('valoracion', null);
+    });
+  });
+
+  if (formCtxClear) {
+    formCtxClear.addEventListener('click', () => {
+      formCtx.classList.remove('is-on');
+      formCtxText.textContent = '';
+    });
+  }
+  if (fMensaje) fMensaje.addEventListener('input', syncWaLink);
+
+  if (form) {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      let valid = true;
+      if (fNombre) {
+        const okName = fNombre.value.trim().length > 0;
+        fNombre.closest('.field').classList.toggle('is-invalid', !okName);
+        if (!okName) valid = false;
+      }
+      if (fEmail) {
+        const okMail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(fEmail.value.trim());
+        fEmail.closest('.field').classList.toggle('is-invalid', !okMail);
+        if (!okMail) valid = false;
+      }
+      if (!valid) return;
+
+      const subject = 'Consulta web · La Teva Immobiliària (' + (fInteres ? fInteres.options[fInteres.selectedIndex].text : 'Info') + ')';
+      const body =
+        'Nombre: ' + fNombre.value.trim() + '\n' +
+        'Teléfono: ' + (fTelefono.value.trim() || '—') + '\n' +
+        'Email: ' + fEmail.value.trim() + '\n' +
+        (formCtx.classList.contains('is-on') ? formCtxText.textContent + '\n' : '') +
+        '\n' + (fMensaje.value.trim() || 'Solicitud de contacto.');
+      const mailHref = 'mailto:coordinacio@latevaimmobiliaria.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+      formStatus.classList.add('is-on');
+      formStatus.innerHTML = (lang === 'cat'
+        ? 'Consulta preparada. S’obrirà el teu client de correu o pots escriure directament a '
+        : 'Consulta preparada. Se abrirá tu cliente de correo o puedes escribir directamente a ')
+        + '<a href="' + mailHref + '" style="color:var(--accent);text-decoration:underline">coordinacio@latevaimmobiliaria.com</a>.';
+      window.location.href = mailHref;
+    });
+  }
+
+  /* ============================================================
+     INIT LAYOUT & RENDER LOOP
+     ============================================================ */
+  window.addEventListener('resize', computeLayout);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(computeLayout);
+  }
+  computeLayout();
+  updateActiveNav();
+  syncWaLink();
+
+  if (heroVid) {
+    const p = heroVid.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+
+  requestAnimationFrame(renderFrame);
+})();
+</script>
+</body>
+</html>
